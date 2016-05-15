@@ -1,2 +1,2 @@
 - https://github.com/jsphon/StateMachine/blob/master/state_machine/examples/Example%201%20-%20Basic.ipynb
-- http://localhost:8888/notebooks/examples/Example%202%20-State%20Variables.ipynb
+- https://github.com/jsphon/StateMachine/blob/master/state_machine/examples/Example%202%20-%20Inter-machine%20communication.ipynb
