@@ -1,3 +1,4 @@
 - [Basic Example](https://github.com/jsphon/StateMachine/blob/master/state_machine/examples/Example%201%20-%20Basic.ipynb)
 - [State Variables](https://github.com/jsphon/StateMachine/blob/master/state_machine/examples/Example%202%20-State%20Variables.ipynb) An example that uses state variables, which can be useful for dynamically changing guard conditions.
 - [Inter-machine Communication](https://github.com/jsphon/StateMachine/blob/master/state_machine/examples/Example%203%20-%20Inter-machine%20communication.ipynb) Shows how machines can send events to each other.
+ - [hierarchical State Machine](https://github.com/jsphon/StateMachine/blob/master/state_machine/examples/Example%204%20-%20Hierarchical%20State%20Machine-Composite%20States.ipynb)
