@@ -12,8 +12,14 @@ It can be used for controlling processes such as twitter bots, traffic lights an
 
 ### PyGraphViz ###
 
+For my Ubuntu machine:
+
 `sudo apt-get install graphviz`
 
 `sudo apt-get install libgraphviz-dev`
 
 `pip install pygraphviz`
+
+For my Debian Machine:
+
+`conda install pygraphviz`
