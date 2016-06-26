@@ -12,6 +12,8 @@ It can be used for controlling processes such as twitter bots, traffic lights an
 
 ### PyGraphViz ###
 
-`sudo apt-get install graphviz`
-`sudo apt-get install libgraphviz-dev`
-`pip install pygraphviz`
+`
+sudo apt-get install graphviz
+sudo apt-get install libgraphviz-dev
+pip install pygraphviz
+`
