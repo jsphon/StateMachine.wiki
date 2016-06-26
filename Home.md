@@ -18,6 +18,8 @@ For my Ubuntu machine:
 
 `sudo apt-get install libgraphviz-dev`
 
+`sudo apt-get install pkg-config`
+
 `pip install pygraphviz`
 
 For my Debian Machine:
