@@ -25,3 +25,17 @@ For my Ubuntu machine:
 For my Debian Machine:
 
 `conda install pygraphviz`
+
+If you get an OSError, this might help:
+
+On a fresh Ubuntu 16.04 installation with Anacondas installed:
+
+sudo apt-get install graphviz
+sudo apt-get install libgraphviz-dev
+pip install pygraphviz
+
+
+
+Issues:
+
+If there is an OSError complaining about dot: https://github.com/pygraphviz/pygraphviz/issues/97
